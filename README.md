@@ -1,2 +1,2 @@
-# Python-Practice
+# Python
 My Python learning and programming practice
