@@ -19,3 +19,6 @@ elif(marks<18 or attendance<50):
 
 else:
     print(name, "is Not Eligible")
+
+'''This program demonstrates the use of logical operators (and, or, not) in Python.
+It determine student eligibility based on marks and attendance percentage.'''
